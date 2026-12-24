@@ -31,6 +31,14 @@ categories = ["library"]
 tags = ["library", "infinity-nexus"]
 
 [[versions]]
+version = "1.0.1"
+published = "2026-12-24"
+game = "26.4.1"
+file = "infinity_nexus_core.hmod"
+sha256 = "e8ac0fc47cd0905d5fab71c5715edcd8dae76221cb6f2c075f322e13f771952c"
+changelog = "Update for Horizon 26.4.1 (SDK fe2aeab): menu screen slot API updated for API 0.2; empty-slot icons and equipment slots use ScreenExtras."
+
+[[versions]]
 version = "1.0.0"
 published = "2026-12-23"
 game = "26.3"

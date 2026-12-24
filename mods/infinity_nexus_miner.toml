@@ -10,7 +10,7 @@ Infinity Nexus Miner adds the Infinity Nexus mining machines to Horizon.
 - Block entity renderer, portal particles and full-cube shapes.
 - Requires Infinity Nexus Core 1.x; install both mods together.
 
-This is a WebAssembly mod built for Horizon 26.3 (API 0.2). The source is in the `infinity_nexus_miner` folder of the linked repository.
+This is a WebAssembly mod built for Horizon 26.3 and 26.4.1 (API 0.2). The source is in the `infinity_nexus_miner` folder of the linked repository.
 """
 authors = ["Reavik"]
 owners = ["Reaviik"]
@@ -20,6 +20,14 @@ source = "https://github.com/Reaviik/InfinityRustMods/tree/main/infinity_nexus_m
 icon = "icons/infinity_nexus_miner.png"
 categories = ["technology"]
 tags = ["miner", "technology", "infinity-nexus"]
+
+[[versions]]
+version = "1.0.1"
+published = "2026-12-24"
+game = "26.4.1"
+file = "infinity_nexus_miner.hmod"
+sha256 = "eebc3976d1ca28df58e3a7acb246dc6cbfaa8b8623029bfb3e8d4c940fcff2e2"
+changelog = "Update for Horizon 26.4.1 (SDK fe2aeab): Lapis Structure renamed to Copper Structure and Obsidian Structure to Netherite Structure (with matching assets, recipes and tags); language encoding fix."
 
 [[versions]]
 version = "1.0.0"

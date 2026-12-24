@@ -1,0 +1,31 @@
+id = "infinity_nexus_cables"
+kind = "mod"
+name = "Infinity Nexus Cables"
+summary = "Configurable cables for items, fluids, energy, redstone, gases and entities with per-face control, four tiers and facades."
+description = """
+Infinity Nexus Cables adds 28 configurable cables to Horizon for moving items, fluids, energy, redstone signals, gases and entities.
+
+- Seven cable types — Item, Fluid, Energy, Redstone, Gas, Entity and Universal — each in four tiers (T1–T4).
+- Per-face configuration: INSERT, EXTRACT or DISABLED mode, filters, transfer limits, redstone behavior and distribution modes (NEAREST, RANDOM, ROUND_ROBIN).
+- Cable Wrench for connection control, INSERT/EXTRACT switching and entity endpoints.
+- Cosmetic facades copied from blocks; configuration GUI, hops panel, metrics screen (K) and optional Jade tooltips.
+- Requires Infinity Nexus Core 1.x; install both mods together.
+
+This is a WebAssembly mod built for Horizon 26.4.1 (API 0.2). The source is in the `infinity_nexus_cables` folder of the linked repository.
+"""
+authors = ["Reavik"]
+owners = ["Reaviik"]
+owner_ids = [122496671]
+license = "MIT"
+source = "https://github.com/Reaviik/InfinityRustMods/tree/main/infinity_nexus_cables"
+icon = "icons/infinity_nexus_cables.png"
+categories = ["technology"]
+tags = ["cables", "technology", "infinity-nexus"]
+
+[[versions]]
+version = "1.0.0"
+published = "2026-12-24"
+game = "26.4.1"
+file = "infinity_nexus_cables.hmod"
+sha256 = "b43aafd23e6b3fe32d3db8c444cde82f8e6d55ee7836ec4e90a081cc39930eed"
+changelog = "First release: 28 configurable cables across seven types and four tiers, per-face configuration, Cable Wrench, facades, configuration GUI, hops panel, metrics screen and optional Jade tooltips."
