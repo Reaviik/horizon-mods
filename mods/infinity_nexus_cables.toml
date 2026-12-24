@@ -5,7 +5,7 @@ summary = "Configurable cables for items, fluids, energy, redstone and entities 
 description = """
 Infinity Nexus Cables adds 28 configurable cables to Horizon across seven types and four tiers, plus the Cable Wrench and Facade items. Cables move items, fluids, energy, redstone signals and entities between blocks, and every face can be configured individually from an in-game GUI.
 
-Version 1.0.0 targets Horizon 26.4.1 (API 0.2) and requires Infinity Nexus Core 1.x installed alongside.
+Version 1.0.1 targets Horizon 26.4.1 (API 0.2) and requires Infinity Nexus Core 1.0.1 installed alongside.
 
 ## Cable types and tiers
 
@@ -93,9 +93,9 @@ categories = ["technology"]
 tags = ["cables", "technology", "infinity-nexus"]
 
 [[versions]]
-version = "1.0.0"
+version = "1.0.1"
 published = "2026-12-24"
 game = "26.4.1"
 file = "infinity_nexus_cables.hmod"
-sha256 = "b43aafd23e6b3fe32d3db8c444cde82f8e6d55ee7836ec4e90a081cc39930eed"
-changelog = "First release: 28 cables across seven types and four tiers with item, fluid, energy, redstone and entity transport, per-face configuration GUI, Cable Wrench and facades."
+sha256 = "59688d3d7a3dfe5e23f7e49fd45b9e454d1b6949dfb3833629543c40ce971523"
+changelog = "First release: 28 cables across seven types and four tiers with item, fluid, energy, redstone and entity transport, per-face configuration GUI, Cable Wrench and facades. Rebuilt for Horizon 26.4.1 against Infinity Nexus Core 1.0.1 (SDK fe2aeab, API 0.2)."

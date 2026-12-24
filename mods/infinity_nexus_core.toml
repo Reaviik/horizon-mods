@@ -78,7 +78,7 @@ Addons depend on the Core as a Rust library and are compiled together with it in
 
 - Wiki page: [Infinity Nexus Core wiki](https://infinitywiki.netlify.app/src/core/core.html)
 - Source code: [Reaviik/InfinityRustMods - infinity_nexus_core](https://github.com/Reaviik/InfinityRustMods/tree/main/infinity_nexus_core)
-- 1.0.1 (Horizon 26.4.1, API 0.2): menu screen slot API updated for API 0.2; empty-slot icons and equipment slots use ScreenExtras.
+- 1.0.1 (Horizon 26.4.1, API 0.2): menu screen slot API updated for API 0.2; empty-slot icons and equipment slots use ScreenExtras; fixed Infinity Component use being rejected by block entity writeback, which could stall machine progress (the Infinity Component no longer gains damage).
 - 1.0.0 (Horizon 26.3): first release of the Core library.
 
 Install Infinity Nexus Core together with the addons you use; they require Core 1.x.
@@ -97,8 +97,8 @@ version = "1.0.1"
 published = "2026-12-24"
 game = "26.4.1"
 file = "infinity_nexus_core.hmod"
-sha256 = "e8ac0fc47cd0905d5fab71c5715edcd8dae76221cb6f2c075f322e13f771952c"
-changelog = "Update for Horizon 26.4.1 (SDK fe2aeab): menu screen slot API updated for API 0.2; empty-slot icons and equipment slots use ScreenExtras."
+sha256 = "2f775284a3f2f28e41c67b5f29972a7813386c29b02d724d2b549f93cbd464ce"
+changelog = "Update for Horizon 26.4.1 (SDK fe2aeab, API 0.2): menu screen slot API updated for API 0.2; empty-slot icons and equipment slots use ScreenExtras; fixed Infinity Component use being rejected by block entity writeback, which could stall machine progress (the Infinity Component no longer gains damage)."
 
 [[versions]]
 version = "1.0.0"

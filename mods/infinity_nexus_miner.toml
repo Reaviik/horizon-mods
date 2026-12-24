@@ -5,7 +5,7 @@ summary = "Miner and compact miner blocks for Horizon with a Data Core, recipes,
 description = """
 Infinity Nexus Miner adds the Infinity Nexus mining machines to Horizon: the **Miner** and the **Compact Miner**. Both machines use a tier component from Infinity Nexus Core, accept Core upgrades, have nine output slots and produce ore drops and crystals while consuming energy.
 
-Version 1.0.1 targets Horizon 26.4.1 (API 0.2); version 1.0.0 targets Horizon 26.3. Requires Infinity Nexus Core 1.x installed alongside; install both mods together.
+Version 1.0.2 targets Horizon 26.4.1 (API 0.2) and requires Infinity Nexus Core 1.0.1 installed alongside; version 1.0.0 targets Horizon 26.3 with Core 1.0.0. Install matching Core and Miner versions together.
 
 ## Machines
 
@@ -79,9 +79,15 @@ The Data Core is a single-stack item that records which ores the Compact Miner m
 - Decorative blocks: 10 color variants (purple, yellow, white, red, orange, blue, pink, green, ancient and the christmas/RGB set) of Light Crystal (light level 15), Clear Glass and Crystal Block, plus the replaceable `structural_block`.
 - 42 blocks and 51 items in total.
 
+## JEI and Jade
+
+- JEI information pages cover the Miner, Compact Miner, Data Core and the 8 crystals (Amber Crystal to Termurium Crystal), in English, Brazilian Portuguese and Simplified Chinese.
+- Jade shows its automatic block tooltip for the Miner and Compact Miner: block name, mod name and the harvest/tool line.
+
 ## Not yet implemented
 
-- Recipe-viewer and block-tooltip integrations are not implemented yet (a few language keys exist, but there is no recipe category or tooltip overlay).
+- JEI recipe categories, catalysts, click areas and recipe transfer are not implemented.
+- Jade does not show machine contents, energy or configured faces.
 - Owner tracking and "miner is full" notifications are not implemented.
 - No commands are registered.
 - The recipe preview slot (slot 18) is not present.
@@ -101,12 +107,12 @@ categories = ["technology"]
 tags = ["miner", "technology", "infinity-nexus"]
 
 [[versions]]
-version = "1.0.1"
+version = "1.0.2"
 published = "2026-12-24"
 game = "26.4.1"
 file = "infinity_nexus_miner.hmod"
-sha256 = "eebc3976d1ca28df58e3a7acb246dc6cbfaa8b8623029bfb3e8d4c940fcff2e2"
-changelog = "Update for Horizon 26.4.1 (SDK fe2aeab): Lapis Structure renamed to Copper Structure and Obsidian Structure to Netherite Structure (with matching assets, recipes and tags); language encoding fix."
+sha256 = "59d334a91c88655aedc973a0ba64e68c81529b0e491d291437107435593feac4"
+changelog = "Update for Horizon 26.4.1 (SDK fe2aeab, API 0.2): adds JEI information pages for the Miner, Compact Miner, Data Core and crystals (English, Brazilian Portuguese and Simplified Chinese) and Jade block tooltips; fixes Miner and Compact Miner progress stalling with an Infinity Component installed (requires Core 1.0.1); structure models now use vanilla block textures instead of copied base textures; Copper Structure and Netherite Structure rename (assets, recipes and tags); language encoding fix."
 
 [[versions]]
 version = "1.0.0"
