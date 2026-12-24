@@ -68,7 +68,7 @@ Version 1.0.0 targets Horizon 26.4.1 (API 0.2) and requires Infinity Nexus Core 
 
 - Gas transport: Gas Cables and the gas page in the GUI exist, but no gas is moved.
 - Network hops panel and metrics screen (the keybind and strings exist in the language file only).
-- Jade tooltips, a 3D wrench overlay showing extraction status and an action to copy an entity ID.
+- Tooltip overlay integration, a 3D wrench overlay showing extraction status and an action to copy an entity ID.
 - Per-face facade rendering and `renderCableUnderFacade`: covered cables render a full block of the facade state, and there is no option to show the cable behind the facade.
 - A configuration file is not generated: the runtime options are fixed defaults (entity endpoint extraction only at the endpoint block, entity scan radius 1, bosses, players and named entities allowed, empty blocked entity list).
 - The `/incstress` command and game tests.

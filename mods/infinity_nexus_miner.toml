@@ -73,17 +73,18 @@ The Data Core is a single-stack item that records which ores the Compact Miner m
 
 ## Recipes and blocks
 
-- 68 mining recipes: 10 for vanilla Minecraft blocks and 58 for blocks from 22 other mod namespaces (such as AE2, Create, Mekanism, Powah, RFTools and XyCraft). The external recipes stay inert unless the matching blocks or tags exist in the instance.
+- 68 mining recipes ship with the mod: 10 for vanilla blocks and 58 for blocks from other mods. Recipes use block ids or generic `#c:ores/...` tags, require a minimum component tier (`#infinity_nexus_core:up_1` to `up_8`) and state whether Fortune applies. A recipe for another mod's block only matches when that block or tag exists in the world.
+- Recipes are data-driven (`infinity_nexus_miner:mining`), so other mods can add recipes for their own blocks.
 - 55 crafting recipes for the machines, structure blocks, decorative blocks and other items.
 - Decorative blocks: 10 color variants (purple, yellow, white, red, orange, blue, pink, green, ancient and the christmas/RGB set) of Light Crystal (light level 15), Clear Glass and Crystal Block, plus the replaceable `structural_block`.
 - 42 blocks and 51 items in total.
 
-## Not yet in this port
+## Not yet implemented
 
-- JEI and Jade integrations are not implemented (some language keys exist, but there is no recipe category or tooltip plugin).
+- Recipe-viewer and block-tooltip integrations are not implemented yet (a few language keys exist, but there is no recipe category or tooltip overlay).
 - Owner tracking and "miner is full" notifications are not implemented.
 - No commands are registered.
-- The 1.7.10/NEI recipe preview slot (slot 18) is not ported.
+- The recipe preview slot (slot 18) is not present.
 
 ## Links
 
